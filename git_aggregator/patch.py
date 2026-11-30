@@ -49,6 +49,7 @@ class Patch(CommandExecutor):
         cmd = [
             "git",
             "am",
+            "--3way",
         ]
         if logger.getEffectiveLevel() != logging.DEBUG:
             cmd.append('--quiet')

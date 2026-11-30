@@ -195,7 +195,7 @@ the aggregated directory.
 Patches
 -------
 
-Patches can be applied with ``git am`` after the merges (and before the
+Patches can be applied with ``git am --3way`` after the merges (and before the
 ``shell_command_after`` commands). Each entry is a local patch file, a
 directory of patch files (applied in sorted order) or a URL.
 
